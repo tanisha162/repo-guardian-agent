@@ -1,0 +1,7 @@
+pyproject.toml
+guardian_workspace/__init__.py
+guardian_workspace/manager.py
+guardian_workspace.egg-info/PKG-INFO
+guardian_workspace.egg-info/SOURCES.txt
+guardian_workspace.egg-info/dependency_links.txt
+guardian_workspace.egg-info/top_level.txt

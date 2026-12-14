@@ -1,0 +1,1 @@
+DEFAULT_AUDIT_PROMPT = "Analyze all Python files in this workspace, identify bugs, security flaws, or missing error handling, and write a structured CODE_AUDIT.md report without modifying source files."

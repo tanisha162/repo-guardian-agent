@@ -1,7 +1,5 @@
 import pytest
-from repo_guardian.agent import run_repo_guardian
-
-def test_missing_workspace_raises(monkeypatch):
-    monkeypatch.setenv("OPENROUTER_API_KEY", "test-key")
+from guardian_workspace.manager import validate_workspace
+def test_invalid_workspace():
     with pytest.raises(FileNotFoundError):
-        run_repo_guardian("non_existent_directory_xyz")
+        validate_workspace("non_existent_xyz")
