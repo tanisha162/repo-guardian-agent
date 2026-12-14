@@ -1,3 +1,5 @@
 ﻿openhands-sdk
 openhands-tools
 python-dotenv
+fastapi
+uvicorn
