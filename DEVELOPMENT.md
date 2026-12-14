@@ -1,6 +1,13 @@
 # Development Guide
 
-Install all local workspace packages in editable mode:
+## Monorepo Packages
+- `guardian-sdk`: Core `GuardianAgent`, `ToolRegistry`, `LLMClient`, and `.agents/skills` loader.
+- `guardian-tools`: Sandboxed `list_files`, `read_file`, `edit_file`, `run_terminal`, `write_audit_report`.
+- `guardian-workspace`: Workspace boundary validation.
+- `guardian-server`: FastAPI endpoints (`POST /audit`, `POST /run`).
+- `clients/python`: Typed Python client (`GuardianClient`).
+
+## Running Tests
 ```bash
-pip install -e guardian-sdk -e guardian-tools -e guardian-workspace -e guardian-server
+pytest
 ```
