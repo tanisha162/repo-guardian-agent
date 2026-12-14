@@ -1,10 +1,10 @@
 import os
 import subprocess
-from guardian_sdk.tools import ToolRegistry
 
 BLOCKED_COMMANDS = ("rm -rf", "del /s", "format ", "shutdown", "mkfs", "rmdir /s")
 
-def build_default_tools(workspace_root: str) -> ToolRegistry:
+def build_default_tools(workspace_root: str):
+    from guardian_sdk.tools import ToolRegistry
     registry = ToolRegistry()
 
     def _safe_path(rel_path: str) -> str:
